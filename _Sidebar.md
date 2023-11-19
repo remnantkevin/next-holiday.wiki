@@ -1,3 +1,5 @@
-- [Hello]()
-  - Yes
-- [Goodbye]()
+<details>
+<summary>Hi</summary
+
+Bye
+</details>
