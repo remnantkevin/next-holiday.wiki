@@ -1,5 +1,6 @@
 <details>
 <summary>Hi</summary
 
-<p class="pl-2">Yes</p>
+<p>Yes</p>
+
 </details>
