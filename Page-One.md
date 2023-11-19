@@ -10,6 +10,6 @@
 }
 ```
 
-<div class="test">
+<my-metadata>
   Hi
-</div>
+</my-metdata>
