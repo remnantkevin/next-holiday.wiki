@@ -4,6 +4,8 @@
 |Repo|[`kev/website`](www.google.com)|
 
 ```frontmatter
-name: test
-year: 167
+{
+  "name": "Test name",
+  "year": 167
+}
 ```
