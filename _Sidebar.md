@@ -1,6 +1,6 @@
-<details>
-<summary>Hi</summary
-
-<p>Yes</p>
-
-</details>
+- Hello
+  - Goodbye
+  - Yes
+- No
+  - Thanks
+- End 
