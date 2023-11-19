@@ -1,15 +1,7 @@
-|Type|Service|
-|---|---|
-|Name|website|
-|Repo|[`kev/website`](www.google.com)|
-
 ```frontmatter
 {
-  "name": "Test name",
-  "year": 167
+  "Type": "Service",
+  "Name": "website",
+  "Repo": "<a href='www.google.com'>kev/website</a>"
 }
 ```
-
-<my-metadata>
-  Hi
-</my-metdata>
