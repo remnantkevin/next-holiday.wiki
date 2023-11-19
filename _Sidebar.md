@@ -20,3 +20,15 @@
   - Ruby
   - Rails
   - A long name that goes on for quite a bit to see what happens
+- Components v2
+  - Button
+  - Avatar
+  - Tabs
+  - Card
+  - Slider
+  - Form
+  - Box
+  - Toggle
+  - Combobox
+  - Dropdown
+  - Select
