@@ -1,1 +1,1 @@
-[Home]()
+[Home](https://github.com/remnantkevin/next-holiday/wiki)
